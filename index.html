@@ -156,4 +156,4 @@ document.addEventListener('input',e=>{if(e.target.id!=='q')return;q=e.target.val
 sb=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);const{data:{session}}=await sb.auth.getSession();session?boot():login()})();
 </script>
 </body>
-</html>Ñ
+</html>
